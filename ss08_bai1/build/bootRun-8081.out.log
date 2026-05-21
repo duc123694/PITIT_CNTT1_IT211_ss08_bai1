@@ -1,0 +1,63 @@
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :resolveMainClassName UP-TO-DATE
+
+> Task :bootRun
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-05-21T22:31:57.167+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] com.bank.digital.Ss08Bai1Application     : Starting Ss08Bai1Application using Java 17.0.19 with PID 14112 (D:\java_wed-service\ss08_bai1\build\classes\java\main started by Admin BVCN88 02 in D:\java_wed-service\ss08_bai1)
+2026-05-21T22:31:57.171+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] com.bank.digital.Ss08Bai1Application     : No active profile set, falling back to 1 default profile: "default"
+2026-05-21T22:31:57.244+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-21T22:31:57.244+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-21T22:31:58.296+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-21T22:31:58.387+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 72 ms. Found 2 JPA repository interfaces.
+2026-05-21T22:31:59.300+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-05-21T22:31:59.322+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-21T22:31:59.323+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-21T22:31:59.390+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-21T22:31:59.391+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2146 ms
+2026-05-21T22:31:59.624+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-21T22:31:59.696+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.49.Final
+2026-05-21T22:31:59.749+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-21T22:32:00.173+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-21T22:32:00.218+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-21T22:32:00.631+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@50693cda
+2026-05-21T22:32:00.634+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-21T22:32:00.705+07:00  WARN 14112 --- [ss08_bai1] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-21T22:32:00.737+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-21T22:32:02.070+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-21T22:32:02.146+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T22:32:02.528+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-21T22:32:03.295+07:00  WARN 14112 --- [ss08_bai1] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-21T22:32:03.768+07:00  WARN 14112 --- [ss08_bai1] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-05-21T22:32:03.810+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-05-21T22:32:03.824+07:00  INFO 14112 --- [ss08_bai1] [  restartedMain] com.bank.digital.Ss08Bai1Application     : Started Ss08Bai1Application in 7.299 seconds (process running for 7.966)
+2026-05-21T22:32:26.158+07:00  INFO 14112 --- [ss08_bai1] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-21T22:32:26.158+07:00  INFO 14112 --- [ss08_bai1] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-21T22:32:26.160+07:00  INFO 14112 --- [ss08_bai1] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.price,
+        p1_0.quantity,
+        p1_0.sku 
+    from
+        products p1_0
+inspectInventory chay: 161 ms
